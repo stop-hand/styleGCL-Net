@@ -7,7 +7,7 @@ The implementation follows the paper's two detection paths:
 - **Text answer path**: semantic/content-style disentanglement, worker style aggregation graph, contrastive diagnostics, spectral clustering, and task-level interpretability.
 - **Categorical label path**: a complementary worker-label correlation detector for pure class-label tasks where text style fingerprints are not meaningful.
 
-The real S4-Dog, TREC, and MULTITuDE data files were not provided, so the project includes synthetic benchmark generators that mimic the paper's dataset sizes, LLM sources, and six attack scenarios. The same CLI can read real CSV files later.
+The project includes synthetic benchmark generators that mimic the paper's dataset sizes, LLM sources, and six attack scenarios. The same CLI can read real CSV files later.
 
 ## Project Layout
 
